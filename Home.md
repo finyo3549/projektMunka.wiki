@@ -11,7 +11,7 @@ Kérjük, használja a wiki oldalakat az alábbi információk eléréséhez:
 - [Adatmodell](https://github.com/finyo3549/projektMunka/wiki/Adatmodell)
 - [Android tesztelés](https://github.com/finyo3549/projektMunka/wiki/Android-tesztel%C3%A9s)
 - [Tesztelési dokumentáció c#](https://github.com/finyo3549/projektMunka/wiki/Tesztel%C3%A9si-dokument%C3%A1ci%C3%B3-c%23)
-- [Weboldal tesztelés] (https://github.com/finyo3549/projektMunka/wiki/Weboldal-tesztel%C3%A9s)
+- [Weboldal tesztelés](https://github.com/finyo3549/projektMunka/wiki/Weboldal-tesztel%C3%A9s)
 
 ## README
 
