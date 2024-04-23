@@ -71,6 +71,7 @@
 | Sikertelen kérés                  | Hibaüzenet                                                 | Igen    | -                | -                                 |
 | Keresési mező használata          | A beírt témát mutatja                                      | Igen    | -                | -                                 |
 | Keresési mező kiürítése           | Az összes téma betöltése                                   | Igen    | -                | -                                 |
+| Keresési mező "placeholder"       | Keresési mezőben van alapértelmezett tájékoztatás | Nem    |   Nem tünteti fel, hogy mire kell keresni | Nem kezelt logika    |
 | Nem létező téma keresése          | Megfelelő tájékoztatás                                     | Igen    | -                | -                                 |
 | Egérmozgásra reagáló gombok       | Megfelelő reakció                                          | Igen    | -                | -                                 |
 | Keresési gomb használata          | Aktiválja a keresést, a keresőmező tartalmát kinyeri       | Igen    | -                | -                                 |
@@ -83,10 +84,80 @@
 | Törlés gomb állapota				| Törlés gomb disabled új téma felvételekor                  | Igen    | -                | -                                 |
 | Téma választása a TopicPage-en    | Megfelelő téma adatokkal tölti be a TopicWindow-t          | Igen    | -                | -                                 |
 | Téma módosítása                   | Sikeres API válasz esetén ment és tájékoztat               | Igen    | -                | -                                 |
-| Téma módosítása                   | Sikertelen API válasz esetén ment és tájékoztat            | Igen    | -                | -                                 |
+| Téma módosítása                   | Sikertelen API válasz esetén tájékoztat            | Igen    | -                | -                                 |
 | Törlés gomb (létező adat)         | Tájékoztat, ha nem lehet törölni                           | Igen    | -                | -                                 |
 | Törlés gomb (sikeres törlés)      | Töröl és tájékoztat                                        | Igen    | -                | -                                 |
 | TopicWindow modalitás             | Mainwindowra nem lehet kattintani                          | Igen    | -                | -                                 |
 | TopicWindow gombok                | Összecsukás és bezárás megfelelő működése                  | Igen    | -                | -                                 |
 | TopicWindow bezárása              | Frissíti az adatokat a TopicPage-en                        | Igen    | -                | -                                 |
 | Keresés utáni TopicWindow bezárás | Keresési mezőben marad a téma és csak azt jeleníti meg     | Nem     | Fejlesztés alatt | Nem kezelt kivétel                |
+
+
+# Kérdések
+
+## QuestionPage, QuestionWindow és QuestionViewModel tesztek
+
+| Megadott adatok             | Elvárt viselkedés                                 | Sikeres | Megjegyzés | Lehetséges okok |
+|-----------------------------|---------------------------------------------------|---------|------------|-----------------|
+| Kérdések menüpont           | QuestionPage tartalmának sikeres betöltése        | Igen    | -          | -               |
+| Sikeres API kérés           | Összes kérdés listázódik                          | Igen    | -          | -               |
+| Sikeres API kérés, üres tábla | Tájékoztatás az üres tábláról                     | Igen    | -          | -               |
+| Sikertelen kérés            | Hibaüzenet                                        | Igen    | -          | -               |
+| Keresési mező használata    | A beírt témához tartozó kérdést mutatja                           | Igen    | -          | -               |
+| Keresési mező kiürítése     | Az összes kérdés betöltése                         | Igen    | -          | -               |
+| Keresési mező "placeholder" | Keresési mezőben van alapértelmezett tájékoztatás | Nem    |   Nem tünteti fel, hogy mire kell keresni | Nem kezelt logika    |
+| Nem létező téma keresése    | Megfelelő tájékoztatás                             | Igen    | -          | -               |
+| Egérmozgásra reagáló gombok | Megfelelő reakció                                 | Igen    | -          | -               |
+| Keresési gomb használata    | Aktiválja a keresést, a keresőmező tartalmát kinyeri | Igen   | -          | -               |
+| Új kérdés gomb              | QuestionWindow megnyílik, üres mezőkkel | Nem  | A válaszok egy alapértelmezett nem üres értéket kapnak  | Fejlesztői mulasztás
+| QuestionWindow api kérések  | Sikeres és sikertelen válaszok kezelése           | Igen    | -          | -               |
+| Üzenetek színe                     | Hiba esetén piros, tájékoztatás esetén zöld            | Igen    | -                                        | -                     |
+| Létező kérdés megadása             | Nem engedi a hozzáadást                                | Nem     | Fejlesztés alatt                         | Nem kezelt kivétel    |
+| Törlés gomb állapota               | Törlés gomb disabled új kérdés felvételekor            | Nem     | Tájékoztat, hogy nem tud törölni         | Fejlesztői mulasztás  |
+| Kérdés választása a QuestionPage-en| Megfelelő kérdés adatokkal tölti be a QuestionWindow-t | Igen    | -                                        | -                     |
+| Kérdés módosítása                  | Sikeres API válasz esetén ment és tájékoztat            | Igen    | -                                        | -                     |
+| Kérdés módosítása                  | Sikertelen API válasz esetén tájékoztat         | Igen    | -                                        | -                     |
+| Törlés gomb (létező adat)          | Tájékoztat, ha nem lehet törölni                        | Igen    | -                                        | -                     |
+| Törlés gomb (sikeres törlés)       | Töröl és tájékoztat                                     | Igen    | -                                        | -                     |
+| QuestionWindow modalitás           | Mainwindowra nem lehet kattintani                       | Igen    | -                                        | -                     |
+| QuestionWindow gombok              | Összecsukás és bezárás megfelelő működése               | Igen    | -                                        | -                     |
+| QuestionWindow bezárása            | Frissíti az adatokat a QuestionPage-en                  | Igen    | -                                        | -                     |
+| Keresés utáni QuestionWindow bezárás | Keresési mezőben marad a téma és a megfelelő kérdéseket jeleníti meg | Nem    | Fejlesztés alatt                         | Nem kezelt kivétel    |
+
+
+# Ranglista
+
+## RankPage és RankViewModel tesztek
+
+| Megadott adatok                      | Elvárt viselkedés                                            | Sikeres | Megjegyzés | Lehetséges okok |
+|--------------------------------------|--------------------------------------------------------------|---------|------------|-----------------|
+| Sikeres API kérések                  | Betöltődik a ranglista                                       | Igen    | -          | -               |
+| Hiba esetén                          | Tájékoztat                                                    | Igen    | -          | -               |
+| A ranglista sorrendje csökkenő       | A ranglista helyezettjei helyes sorrendben jelennek meg      | Igen    | -          | -               |
+| Az első 3 helyezett színe            | Az első három helyezett megfelelő színnel jelenik meg        | Igen    | -          | -               |
+| A többi eredmény színe                | A többi eredmény megfelelő színnel jelenik meg                | Igen    | -          | -               |
+| A megfelelő adatok látszódnak         | A rank objektumok adatai helyesen jelennek meg               | Igen    | -          | -               |
+| Gombok reagálnak az egérmozgásra      | Gombok megfelelően reagálnak az egér mozgására                | Igen    | -          | -               |
+| Frissítés gomb                        | Újra lekéri az adatokat és sorbarendezi                       | Igen    | -          | -               |
+| Reset gomb, sikertelen kérés          | Tájékoztat a sikertelen kérésről                              | Igen    | -          | -               |
+| Reset gomb, sikeres kérés             | Nullázza a pontszámokat az adatbázisban                       | Igen    | -          | -               |
+| Az oldal reszponzív                   | Az oldal minden eszközön megfelelően jelenik meg              | Igen    | -          | -               |
+| Reset gomb (2024.04.23.)   | A ranglista nullázása     | Nem     | Adatbázishiba: Hiba a "score" tulajdonság hozzárendelésénél, részletek a hibanaplóban. | Publikálás utáni probléma, nem kezelt null kivétel |
+
+
+# Api kérések
+
+## QuizApiService tesztek
+
+| Teszt eset megnevezése         | Elvárt viselkedés                                      | Sikeres | Megjegyzés                                        | Lehetséges okok                        |
+|--------------------------------|--------------------------------------------------------|---------|---------------------------------------------------|----------------------------------------|
+| Sikeres POST kérés             | Az adatokat sikeresen elküldi és megfelelő választ kap | Igen    | -                                                 | -                                      |
+| Sikertelen POST kérés          | Megfelelő hibaüzenet megjelenítése                     | Igen    | Hiba kezelése helyesen történik                    | Hálózati hiba, szerveroldali probléma  |
+| GET kérés visszaadja az adatokat | Sikeresen lekéri és deszerializálja az adatokat        | Igen    | -                                                 | -                                      |
+| Sikertelen GET kérés           | Hibaüzenet megjelenítése sikertelen kérés esetén       | Igen    | A kapott hibaüzenet megfelelő                       | Hálózati hiba, szerveroldali probléma  |
+| Sikeres PUT kérés              | Az adatokat sikeresen frissíti                         | Igen    | -                                                 | -                                      |
+| Sikertelen PUT kérés           | Megfelelő hibaüzenet megjelenítése                     | Igen    | A válasz megfelelő hibakezelése                     | Adatformátum hiba, hálózati probléma   |
+| Sikeres DELETE kérés           | Sikeresen törli az adatokat                            | Igen    | -                                                 | -                                      |
+| Sikertelen DELETE kérés        | Hibaüzenet a törlés sikertelenségéről                  | Igen    | A kapott hibaüzenet pontos és releváns             | Hálózati hiba, jogosultsági probléma   |
+| Token nélküli kérés            | Hibaüzenet a hitelesítés hiányáról                     | Igen    | A hitelesítés hiányának kezelése megfelelő         | Hiányzó vagy érvénytelen token         |
+| Válasz deszerializálási hiba   | Deszerializálási hiba kezelése                         | Igen    | A JSON formátum hibáinak helyes kezelése           | Érvénytelen JSON válasz                |
