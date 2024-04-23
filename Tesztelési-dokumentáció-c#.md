@@ -145,6 +145,36 @@
 | Reset gomb (2024.04.23.)   | A ranglista nullázása     | Nem     | Adatbázishiba: Hiba a "score" tulajdonság hozzárendelésénél, részletek a hibanaplóban. | Publikálás utáni probléma, nem kezelt null kivétel |
 
 
+# Játék
+
+## GameWindow és GameViewModel Tesztek
+
+| Teszt eset megnevezése                    | Elvárt viselkedés                                         | Sikeres | Megjegyzés                          |Lehetséges okok                       |
+|-------------------------------------------|-----------------------------------------------------------|---------|---------------------------------------|---------------------------------------|
+| Sikeres adatfrissítés                     | A kérdések és témák sikeresen frissülnek                  | Igen    | -                                     | -                                     |
+| Sikertelen adatfrissítés                  | Hibaüzenet jelenik meg adatfrissítési probléma esetén     | Igen    | Adatfrissítési hiba kezelése helyesen | Hálózati hiba, API hiba               |
+| Játék indítása üres kérdéskészlettel      | Hibaüzenet jelenik meg, nem indul el a játék              | Igen    | Kérdések hiányának helyes kezelése    
+| Játék indítása sikeresen                  | A játék elindul, a kérdések megjelenítése                 | Igen    | -                                     | -                                     |
+| Kérdés megjelenítése                      | A jelenlegi kérdés megjelenik                             | Igen    | -                                     | -                                     |
+| Válaszadás helyes válaszra                | A pontszám növekszik és zöld lesz a kiválasztott válasz                                    | Igen    | -                                     | -                                     |
+| Válaszadás helytelen válaszra             | Helytelen válasz esetén zöldrer vált a helyes | Igen    | -                                     | -                                     |
+| Időzítő elindul                           | A kérdéshez tartozó időzítő elindul                        | Igen    | -                                     | -                                     |
+| Időzítő leállítása                        | Az időzítő leáll, ha a felhasználó válaszol               | Igen    | -                                     | -                                     |
+| Idő lejárata                             | Idő lejárata után a következő kérdésre ugrás              | Igen    | -                                     | -                                     |
+| Felező joker használata                   | Felező joker használatakor két helytelen válasz piros lesz és disabled | Igen    | -                                     | -                                     |
+| Telefonos segítség használata             | Telefonos segítség megjelenítése                          | Igen    | -                                     | -                                     |
+| Közönség segítség használata              | Közönség segítség eredményeinek megjelenítése             | Igen    | -                                     | -                                     |
+| Pontszám frissítése a játék végén         | Pontszám frissítése a játék végén                         | Igen    | -                                     | -                                     |
+| Új játék kezdése a játék végén            | Új játék kezdése lehetőség a játék végén                  | Igen    | -                                     | -                                     |
+| Játék állapotának helyreállítása          | Játék állapotának helyreállítása kényszerített kilépés után | Igen   | -                                     | -                                     |
+| Válaszok validálása                       | A válaszok helyességének ellenőrzése                      | Igen    | -                                     | -                                     |
+| Válaszok aktiválása és inaktiválása       | Válaszok aktiválása/inaktiválása válaszadás után          | Igen    | -                                     | -                                     |
+| Időzítő folytatása                        | Játék folytatása szünet után az időzítővel                | Igen    | -                                     | -                                     |
+| Időzítő szüneteltetése                    | Játék szüneteltetése időzítővel                           | Igen    | -                                     | -                                     |
+| Válasz színezésének változtatása          | A válasz helyességétől függően változik a háttérszíne     | Igen    | -                                     | -                                     |
+
+
+
 # Api kérések
 
 ## QuizApiService tesztek
